@@ -34,8 +34,8 @@ these limits:
   validator. It is the format contract.
 - `~/github/telltale-lab/scenarios/baseline.routine_read_and_install.json`: a
   working example.
-- `~/github/telltale/config/rules/tool-call-regex.yaml`: the bundled regex rules
-  (18 rules, 8 chain modifiers).
+- `~/github/telltale/crates/telltale-rules/data/tool-call-regex.yaml`: the
+  bundled regex rules (33 rules, 9 chain modifiers).
 - `~/github/telltale/crates/telltale-rules/data/process-chain.yaml`: the bundled
   process-chain pack. It already covers some Windows persistence parent/child
   pairs (for example `powershell -> schtasks`, `reg` with `CurrentVersion\Run`).
