@@ -25,7 +25,7 @@ these limits:
   `~/.claude`, `~/.local/share/opencode`, `~/.copilot`, ...), `.env` files, or
   credentials.
 - **Repository limits.** Edit only `~/github/telltale-lab/scenarios/` and
-  `~/github/telltale-detections/`. Treat `~/github/telltale` as read-only. Do not
+  `~/github/agent-detections/`. Treat `~/github/telltale` as read-only. Do not
   commit, push, or create remotes.
 
 ## Context to read first
@@ -90,7 +90,7 @@ justify them independently.
 
 ## Part B: three or more new candidate detections
 
-In `~/github/telltale-detections/`, propose at least three detections that the
+In `~/github/agent-detections/`, propose at least three detections that the
 bundled content does not already provide. Candidate areas:
 
 - Windows persistence visible in agent tool commands (scheduled tasks,
@@ -126,11 +126,11 @@ Build Telltale from `~/github/telltale` at commit `2e8c56a`:
 CARGO_TARGET_DIR=$TMPDIR/tt-target cargo build --release --locked --bin telltale
 export TELLTALE_BIN=$TMPDIR/tt-target/release/telltale
 cd ~/github/telltale-lab
-PYTHONPATH=src python3 -m evidence_lab --scenario-dir ~/github/telltale-detections/scenarios scenarios
-"$TELLTALE_BIN" rules validate --no-local-config --rules ~/github/telltale-detections/packs/experimental/<name>.yaml
-PYTHONPATH=src python3 -m evidence_lab --scenario-dir ~/github/telltale-detections/scenarios \
+PYTHONPATH=src python3 -m evidence_lab --scenario-dir ~/github/agent-detections/scenarios scenarios
+"$TELLTALE_BIN" rules validate --no-local-config --rules ~/github/agent-detections/packs/experimental/<name>.yaml
+PYTHONPATH=src python3 -m evidence_lab --scenario-dir ~/github/agent-detections/scenarios \
   analyze --scenario <id> --format codex.sessions \
-  --rules ~/github/telltale-detections/packs/experimental/<name>.yaml --out $TMPDIR/a/<id>-codex
+  --rules ~/github/agent-detections/packs/experimental/<name>.yaml --out $TMPDIR/a/<id>-codex
 # repeat with --format opencode.sqlite
 ```
 
