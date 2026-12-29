@@ -22,7 +22,7 @@ PYTHONDONTWRITEBYTECODE=1 TELLTALE_BIN=/path/to/telltale \
 ```
 
 Put generated stores, reports, and build output outside the repositories. The
-companion [detections gate](https://github.com/Dark-Roast-Cyber/telltale-detections/blob/main/scripts/linux-check.sh)
+companion [detections gate](https://github.com/Dark-Roast-Cyber/agent-detections/blob/main/scripts/linux-check.sh)
 owns its revision requirements and runs the combined local Linux assessment.
 
 `generate` and `analyze` take `--profile`. The default, `compatible`, writes
@@ -42,5 +42,5 @@ and reserved URL hosts.
 
 ## Related
 
-- [Candidate detections](https://github.com/Dark-Roast-Cyber/telltale-detections): provisional rule packs assessed with this lab
+- [Candidate detections](https://github.com/Dark-Roast-Cyber/agent-detections): provisional rule packs assessed with this lab
 - [Agent Archaeology](https://agentarchaeology.ai/): evidence and investigation context
